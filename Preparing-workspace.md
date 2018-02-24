@@ -60,3 +60,9 @@
 |  Переменная  |                           Назначение                          |
 |:------------:|:-------------------------------------------------------------:|
 | DATABASE_URL | Содержит JDBC строку для подключения к базе данных PostgreSQL |
+
+## Vue Dev Tools
+
+Средства разработчика Vue для различных браузеров, а также в виде standalone приложения можно загрузить по следующей ссылке: https://github.com/vuejs/vue-devtools
+
+![Vue Dev Tools](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/vue-dev-tools.png)
