@@ -13,7 +13,7 @@
 ### Использование ECMAScript 6
 
 1. Открываем настройки.
-2. Переходим в раздел **Languages & Frameworks > JavaScript**
+2. Переходим в раздел **Languages & Frameworks > JavaScript**.
 3. Проверяем, что выбраны настройки для текущего проекта (стоит отметка **For current project**).
 4. Устанавливаем **JavaScript language version** в **ECMAScript 6**.
 
@@ -22,7 +22,7 @@
 ### Выбор конфигурации Webpack
 
 1. Открываем настройки.
-2. Переходим в раздел **Languages & Frameworks > JavaScript > Webpack**
+2. Переходим в раздел **Languages & Frameworks > JavaScript > Webpack**.
 3. Проверяем, что выбраны настройки для текущего проекта (стоит отметка **For current project**).
 4. В строке **webpack configuration file** выбираем файл, расположенный в проекте по следующему пути: **src/main/vue/build/webpack.dev.conf.js**.
 
@@ -31,7 +31,7 @@
 ### Использование ESLint
 
 1. Открываем настройки.
-2. Переходим в раздел **Languages & Frameworks > JavaScript > Code Quality Tools > ESLint**
+2. Переходим в раздел **Languages & Frameworks > JavaScript > Code Quality Tools > ESLint**.
 3. Проверяем, что выбраны настройки для текущего проекта (стоит отметка **For current project**).
 4. Ставим галочку в пункте **Enabled**.
 5. В строке **Node interpreter** выбираем **Project** (должен быть указан путь до вашей системной установки Node.js). В качестве альтернативы можно указать путь до локальной копии Node.js, которая появляется в проекте после сборки (**src/main/vue/node/node**).
@@ -45,13 +45,27 @@
 Конфигурация ESLint для данного проекта требует использования одинарных кавычек для строк в JS коде. Так как импорты, чаще всего, IDE проставляет за вас, есть смысл сразу настроить использование одинарных кавычек в таких случаях.
 
 1. Открываем настройки.
-2. Переходим в раздел **Editor > Code Style > JavaScript**
+2. Переходим в раздел **Editor > Code Style > JavaScript**.
 3. Проверяем, что выбраны настройки для текущего проекта (стоит отметка **For current project**).
 4. В разделе **Scheme** выбираем пункт **Project**.
 5. Открываем вкладку **Punctuation**.
 6. Во второй строке выбираем пункт **single** после слова **Use**.
 
 ![import-quotes](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/import-quotes.png)
+
+### Плагин для поддержки Vue
+
+1. Открываем настройки.
+2. Переходим в раздел **Plugins**.
+3. Нажимаем кнопку **Install JetBrains plugin..**
+4. В строке поиска вбиваем Vue.
+5. Выбираем плагин **Vue.js**.
+6. Нажимаем кнопку **Install**.
+7. Перезапускаем IDE.
+
+![vue-plugin-1](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/vue-plugin-1.png)
+
+![vue-plugin-2](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/vue-plugin-2.png)
 
 ## Переменные окружения
 
