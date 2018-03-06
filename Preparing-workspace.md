@@ -53,6 +53,15 @@
 
 ![import-quotes](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/import-quotes.png)
 
+### Убираем обязательный отступ внутри script тега
+
+1. Открываем настройки.
+2. Переходим в раздел **Editor > Code Style > HTML**.
+3. Проверяем, что выбраны настройки для текущего проекта (стоит отметка **For current project**).
+4. В пункте **Do not indent children of** добавляем тег **script**.
+
+![script-indents](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/script-indents.png)
+
 ### Плагин для поддержки Vue
 
 1. Открываем настройки.
