@@ -1,5 +1,19 @@
 # Подготовка рабочего пространства
 
+## Переменные окружения
+
+Для работы приложения, необходимо установить переменные окружения, представленные в таблице.
+
+|      Переменная      | Профиль |                 Назначение                 |
+|:--------------------:|:-------:|:------------------------------------------:|
+|     DATABASE_URL     |   Все   | JDBC строка для подключения к PostgreSQL   |
+|       CLIENT_ID      | default | Client ID для авторизации через GitHub     |
+|     CLIENT_SECRET    | default | Client Secret для авторизации через GitHub |
+|  REVIEW_DB_PASSWORD  |  review | Пароль к H2                                |
+|   REVIEW_CLIENT_ID   |  review | Client ID для авторизации через GitHub     |
+| REVIEW_CLIENT_SECRET |  review | Client Secret для авторизации через GitHub |
+|  REVIEW_OAUTH_SERVER |  review | Адрес OAuth сервера                        |
+
 ## Node.js
 
 Для комфортной работы с frontend частью приложения, необходимо установить [Node.js](https://nodejs.org).
@@ -75,14 +89,6 @@
 ![vue-plugin-1](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/vue-plugin-1.png)
 
 ![vue-plugin-2](https://raw.githubusercontent.com/ncedu-tlt/social-network/master/wiki/images/workspace/vue-plugin-2.png)
-
-## Переменные окружения
-
-Для работы приложения, необходимо установить переменные окружения, представленные в таблице.
-
-|  Переменная  |                           Назначение                          |
-|:------------:|:-------------------------------------------------------------:|
-| DATABASE_URL | Содержит JDBC строку для подключения к базе данных PostgreSQL |
 
 ## Vue Dev Tools
 
