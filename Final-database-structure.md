@@ -1,1 +1,0 @@
-![Структура БД](https://user-images.githubusercontent.com/27953767/37052810-daa3ca36-2193-11e8-85a2-badc6cc31c8c.png)
